@@ -377,18 +377,19 @@ function chips(){
 }
 
 /* темы */
-const PALS=[['pud','Розовая пудра'],['got','Готика']],STYS=[['cl','Классика'],['mag','Журнал']];
-let TH={pal:'pud',sty:'cl',ch:{}};
-try{const t=JSON.parse(localStorage.getItem('wth')||'null');if(t)TH=Object.assign(TH,t);TH.ch=TH.ch||{}}catch(e){}
-function applyTh(){const p=(V!=='chars'&&charId&&TH.ch[charId])||TH.pal;document.body.dataset.pal=p;document.body.dataset.sty=TH.sty;const m=document.querySelector('meta[name=theme-color]');if(m&&p==='got')m.content='#17121a'}
+const PALS=[['pud','Серо-розовая · Classic'],['got','Midnight Pearl'],['cherry','Black Cherry']],JOURNAL_PALS=[['paper','Оригинальная журнальная бумага'],['theme','В цветах темы']],PAL_SWATCHES={pud:['#2b292d','#3a373c','#f29cb8','#f0e7eb'],got:['#18191b','#252629','#c8c0b4','#f1eee8'],cherry:['#191719','#262124','#c16c83','#f4e3e5']},STYS=[['cl','Классика'],['mag','Журнал']];
+let TH={pal:'pud',sty:'cl',journal:'theme',ch:{}};
+try{const t=JSON.parse(localStorage.getItem('wth')||'null');if(t)TH=Object.assign(TH,t);TH.ch=TH.ch||{};if(!TH.journalExplicit)TH.journal='theme'}catch(e){}
+function applyTh(){const selected=(V!=='chars'&&charId&&TH.ch[charId])||TH.pal,p=PALS.some(x=>x[0]===selected)?selected:'pud';document.documentElement.dataset.pal=p;document.body.dataset.pal=p;document.body.dataset.sty=TH.sty;document.body.dataset.journal=TH.journal==='theme'?'theme':'paper';const m=document.querySelector('meta[name=theme-color]');if(m)m.content=getComputedStyle(document.body).getPropertyValue('--bg').trim()||'#2b292d'}
 function saveTh(){try{localStorage.setItem('wth',JSON.stringify(TH))}catch(e){}applyTh()}
 function openTh(){
   const b=(on,fn,t)=>`<button class="${on?'':'ghost'}" onclick="${fn}">${t}</button>`;
-  let h='<div class="ml"><div class="note" style="margin:10px 0 0">Цвета для всего сайта</div>'+PALS.map(p=>b(TH.pal===p[0],`setTh('pal','${p[0]}')`,p[1])).join('')+'<div class="note" style="margin:14px 0 0">Стиль</div>'+STYS.map(p=>b(TH.sty===p[0],`setTh('sty','${p[0]}')`,p[1])).join('');
-  if(V!=='chars'&&charId){const c=TH.ch[charId]||'';h+=`<div class="note" style="margin:14px 0 0">Цвета только для «${esc(charName(charId))}»</div>`+b(!c,`setTh('ch','')`,'Как на всём сайте')+PALS.map(p=>b(c===p[0],`setTh('ch','${p[0]}')`,p[1])).join('')}
-  $('thBody').innerHTML=h+'</div>';dTh.showModal()
+  const palette=(p,on,k)=>`<button class="wd-palette${on?' selected':''}" aria-pressed="${on}" onclick="setTh('${k}','${p[0]}')"><span class="wd-swatches">${PAL_SWATCHES[p[0]].map(c=>`<i style="background:${c}"></i>`).join('')}</span><span>${p[1]}</span><span aria-hidden="true">${on?'✓':''}</span></button>`;
+  let h='<div class="ml"><div class="note" style="margin:10px 0 0">Цвета для всего сайта</div>'+PALS.map(p=>palette(p,TH.pal===p[0],'pal')).join('')+'<div class="note" style="margin:14px 0 0">Стиль интерфейса</div>'+STYS.map(p=>b(TH.sty===p[0],`setTh('sty','${p[0]}')`,p[1])).join('')+'<div class="note" style="margin:14px 0 0">Страницы журналов</div>'+JOURNAL_PALS.map(p=>b(TH.journal===p[0],`setTh('journal','${p[0]}')`,p[1])).join('');
+  if(V!=='chars'&&charId){const c=TH.ch[charId]||'';h+=`<div class="note" style="margin:14px 0 0">Цвета только для «${esc(charName(charId))}»</div>`+b(!c,`setTh('ch','')`,'Как на всём сайте')+PALS.map(p=>palette(p,c===p[0],'ch')).join('')}
+  $('thBody').innerHTML=h+'</div>';if(!dTh.open)dTh.showModal()
 }
-function setTh(k,v){if(k==='ch'){if(v)TH.ch[charId]=v;else delete TH.ch[charId]}else TH[k]=v;saveTh();openTh()}
+function setTh(k,v){if(k==='ch'){if(v)TH.ch[charId]=v;else delete TH.ch[charId]}else if(k==='pal'){TH.pal=v;TH.ch={}}else if(k==='journal'){TH.journal=v;TH.journalExplicit=true}else TH[k]=v;saveTh();openTh()}
 const SIZES=[['s','Компактные','как раньше'],['m','Средние','под пропорции фото'],['l','Крупные','']];
 function openSz(){$('szList').innerHTML=SIZES.map(z=>`<button class="${SZ===z[0]?'':'ghost'}" onclick="setSz('${z[0]}')">${z[1]}${z[2]?' · '+z[2]:''}</button>`).join('');dSz.showModal()}
 function setSz(k){SZ=k;document.body.dataset.sz=k;try{localStorage.setItem('wds',k)}catch(e){}dSz.close()}
@@ -672,7 +673,7 @@ async function pull(silent){
 wdInit();
 </script>
 
-<!-- Wardrobe 2.0: gallery upgrade. Paste before </body>, after the existing script. -->
+<!-- Wardrobe 2.0: gallery upgrade. -->
 <style>
 /* Maintain the existing theme, and retain the original star. */
 body[data-sz="s"]{--ar:3/4;--pbg:#fff;--tw:112px;--gw:116px}
@@ -979,8 +980,115 @@ html,dialog,#det .db{scrollbar-width:thin;scrollbar-color:#d6a0b7 transparent}
  const previousRender=render;render=function(){previousRender();setup()};
  function setup(){document.querySelectorAll('.w26cover').forEach(x=>x.remove());const main=$('main');if(V!=='shelf'&&V!=='cat')return;const top=main.querySelector('.cb');if(!top)return;top.append(modeControl());for(const b of $('w26Tools')?.querySelectorAll('button')||[]){if(b.textContent.trim()==='Обложка'){b.textContent='Настроить журнал';b.onclick=()=>editIssue(catId);b.hidden=magazine()}}if(!magazine()||selOn)return;if(V==='shelf'&&!filterOn())buildShelf();if(V==='cat'){const c=S.cats.find(x=>x.id===catId);if(c){main.querySelectorAll('.gr,.empty').forEach(x=>x.remove());buildIssue(c);const hero=main.querySelector('.w27-hero .w27-controls');if(hero&&can())hero.append(button('Добавить наряды',()=>openAdd(c.id)))}}}
  setup();
+
+ // Wardrobe 2.8 — The Fashion Edit (read-only presentation of existing catalog)
+ let editorial='home',lastSurprise=null;
+ const nav=document.querySelector('nav'), homeNav=button('Главная',()=>showEditorial('home'));
+ homeNav.id='nEditorial';homeNav.classList.remove('ghost');homeNav.innerHTML='<svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8v10h-6v-7H9v7H3z"/></svg>Главная';nav.prepend(homeNav);
+ const owner=i=>S.cats.find(c=>c.id===i.cat)?.char;
+ const validItems=()=>S.items.filter(i=>S.chars.some(ch=>ch.id===owner(i)));
+ const dateId=i=>Number(String(i.id).replace(/^[a-z]+/i,''))||0;
+ const sortedCats=()=>S.cats.filter(c=>S.chars.some(ch=>ch.id===c.char)).slice().sort((a,b)=>Math.max(dateId(b),...outfits(b).map(dateId))-Math.max(dateId(a),...outfits(a).map(dateId)));
+ const photo=(src,cls='',alt='')=>{const im=el('img',cls);im.src=src;im.alt=alt;im.loading='lazy';return im};
+ const action=(label,fn,primary=false)=>{const b=button(label,fn,primary);b.classList.add('we-action');return b};
+ function showEditorial(view){editorial=view;selOn=false;sel.clear();clearF();V='chars';render();scrollTo(0,0)}
+ const priorGo=go;go=function(v,c){editorial=null;priorGo(v,c)};
+ const priorEnter=enterChar;enterChar=function(id){editorial=null;priorEnter(id)};
+ function openEditorialItem(i){if(!i||!owner(i))return;charId=owner(i);clearF();V='chars';openItem(i.id)}
+ function surprise(pool=validItems()){if(!pool.length){toast('Подходящих нарядов пока нет');return}const other=pool.filter(i=>i.id!==lastSurprise),p=other.length?other:pool;const i=p[Math.floor(Math.random()*p.length)];lastSurprise=i.id;openEditorialItem(i)}
+ function openIssue(c){if(!c)return;editorial=null;charId=c.char;clearF();modes[charId]='magazine';try{localStorage.setItem(key,JSON.stringify(modes))}catch(_){}go('cat',c.id)}
+ const moods=[['Романтика',/romantic|coquette|lace|romance|романт|кружев/i],['Готика',/goth|vampire|noir|dark romantic|готик|вампир/i],['Повседневность',/casual|everyday|streetwear|daily|повседнев/i],['Роскошь',/couture|luxur|elegant|evening gown|роскош|вечерн/i],['Сказка',/fantasy|fairy|princess|magical|сказ|фе[яй]/i],['Бунтарство',/punk|emo|grunge|metalhead|панк|гранж/i]];
+ const moodPool=re=>validItems().filter(i=>re.test([i.desc,i.naiPrompt,catName(i.cat),...(Array.isArray(i.tags)?i.tags:[])].join(' ')));
+ function heading(title,sub,callback){const h=el('div','we-section-head');const l=el('div');l.append(el('span','we-kicker',sub),el('h2','',title));h.append(l);if(callback)h.append(action('Смотреть все →',callback));return h}
+ function issueCard(c){const b=el('button','we-issue');b.type='button';b.onclick=()=>openIssue(c);b.append(cover(c));const caption=el('div','we-issue-meta');caption.append(el('strong','',issue(c).title||c.name),el('small','',charName(c.char)+' · '+outfits(c).length+' обр.'));b.append(caption);return b}
+ function modelCard(ch){const b=el('button','we-model');b.type='button';b.onclick=()=>enterChar(ch.id);if(ch.img)b.append(photo(ch.img));else b.append(el('span','we-initial',ch.name?.[0]||'✦'));b.append(el('strong','',ch.name),el('small','',itemsOf(ch.id).length+' образов'));return b}
+ function drawEditorial(){
+  const m=$('main');m.classList.add('we-main');m.replaceChildren();$('title').textContent='Wardrobe';$('bar').hidden=true;$('nChars').classList.remove('on');$('nShelf').hidden=$('nFav').hidden=false;$('nShelf').classList.toggle('on',editorial==='journals');$('nFav').classList.toggle('on',editorial==='favorites');homeNav.classList.toggle('on',editorial==='home');
+  const root=el('section','we-editorial');m.append(root);
+  const mast=el('div','we-mast');mast.append(el('span','we-kicker','PRIVATE FASHION ARCHIVE'),el('h2','','WARDROBE'),el('span','we-edition','THE FASHION EDIT  ·  '+new Date().toLocaleDateString('ru',{month:'long',year:'numeric'})));root.append(mast);
+  const items=validItems(),cats=sortedCats(),today=new Date(),day=Date.UTC(today.getFullYear(),today.getMonth(),today.getDate())/86400000;
+  if(editorial==='journals'||editorial==='favorites'){const isFav=editorial==='favorites';root.append(heading(isFav?'Избранное':'Журнальный киоск',isFav?'PRIVATE FAVORITES':'ALL ISSUES'),action('← На главную',()=>showEditorial('home')));const grid=el('div','we-grid');if(isFav){for(const i of items.filter(i=>i.fav)){const b=el('button','we-fav');b.type='button';b.onclick=()=>openEditorialItem(i);if(i.img)b.append(photo(i.img));b.append(el('strong','',catName(i.cat)),el('small','',charName(owner(i))));grid.append(b)}}else cats.forEach(c=>grid.append(issueCard(c)));root.append(grid);if(!grid.children.length)root.append(el('p','we-empty',isFav?'Любимые наряды появятся здесь.':'Выпусков пока нет.'));return}
+  const muses=S.chars.filter(c=>itemsOf(c.id).some(i=>i.img)||c.img);
+  const muse=muses.length?muses[day%muses.length]:null,looks=muse?itemsOf(muse.id).filter(i=>i.img):[],look=looks.length?looks[day%looks.length]:null;
+  const hero=el('div','we-hero'), art=el('div','we-art');if(look?.img||muse?.img){const src=muse?.img||look.img;const im=photo(src,'we-hero-img',muse.name);im.loading='eager';art.append(im)}else art.append(el('span','we-initial','✧'));
+  const story=el('div','we-story');story.append(el('span','we-kicker','THE COVER STORY'),el('h2','','Muse of the Day'),el('div','we-rule','✧'),el('h3','',muse?.name||'Твоя история'),el('p','',look?catName(look.cat):'Личный архив моды и вдохновения'));
+  if(muse)story.append(action('Портфолио →',()=>enterChar(muse.id)));if(look){const daily=el('button','we-daily');daily.type='button';daily.onclick=()=>openEditorialItem(look);if(look.img)daily.append(photo(look.img));const copy=el('span','we-daily-copy');copy.append(el('small','','ОБРАЗ ДНЯ'),el('strong','',catName(look.cat)),el('span','','Смотреть →'));daily.append(copy);story.append(daily)}
+  const quick=el('div','we-quick');quick.append(action('⚄  Случайный образ',()=>surprise(),true),action('✧  Выбрать по настроению',()=>root.querySelector('.we-moods')?.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth',block:'center'})),action('◇  Из глубин архива',()=>{const p=items.slice().sort((a,b)=>dateId(a)-dateId(b));surprise(p.slice(0,Math.max(1,Math.ceil(p.length/4))))}));hero.append(art,story,quick);root.append(hero);
+  root.append(heading('Свежие выпуски','THE COLLECTIONS',()=>showEditorial('journals')));const shelf=el('div','we-shelf');cats.slice(0,8).forEach(c=>shelf.append(issueCard(c)));if(!shelf.children.length)shelf.append(el('p','we-empty','Создай первую коллекцию в гардеробе.'));root.append(shelf);
+  const panels=el('div','we-panels');
+  const models=el('section','we-panel');models.append(el('span','we-kicker','THE MODELS'),el('h2','','Наши музы'));const faces=el('div','we-faces');S.chars.forEach(c=>faces.append(modelCard(c)));models.append(faces,action('Все персонажи →',()=>go('chars')));
+  const mood=el('section','we-panel we-moods');mood.append(el('span','we-kicker','STYLE MOOD'),el('h2','','Какой сегодня вайб?'));const chips=el('div','we-mood-chips');for(const [label,re] of moods){const p=moodPool(re);const b=el('button','we-mood-card');b.type='button';b.onclick=()=>surprise(moodPool(re));b.disabled=!p.length;b.title=p.length+' образов';const sample=p.find(i=>i.img);if(sample)b.append(photo(sample.img));b.append(el('span','',label));chips.append(b)}mood.append(chips);
+  const collection=el('section','we-panel we-library');collection.append(el('span','we-kicker','YOUR PRIVATE ARCHIVE'),el('h2','','Журнальная полка'));const stack=el('div','we-stack');cats.slice(0,3).forEach(c=>{const b=el('button','we-stack-cover');b.type='button';b.setAttribute('aria-label','Открыть '+c.name);b.onclick=()=>openIssue(c);b.append(cover(c));stack.append(b)});collection.append(stack,el('p','',cats.length+' коллекций · '+items.length+' образов'),action('Все журналы →',()=>showEditorial('journals')),action('♡  Избранное · '+items.filter(i=>i.fav).length,()=>showEditorial('favorites')));panels.append(models,mood,collection);root.append(panels);
+  const footer=el('div','we-footer');footer.append(el('span','we-kicker','FASHION IS A FORM OF STORYTELLING'),el('span','','✧'));root.append(footer)
+ }
+ const navText=(id,label)=>{const b=$(id);const node=[...b.childNodes].find(n=>n.nodeType===3&&n.textContent.trim());if(node)node.textContent=label;else b.append(document.createTextNode(label))};
+ const editRender=render;render=function(){editRender();$('main').classList.remove('we-main');document.body.classList.toggle('we-active',!!editorial);homeNav.classList.toggle('on',!!editorial&&editorial==='home');navText('nShelf',editorial?'Журналы':'Шкаф');navText('nFav',editorial?'Избранное':'Любимое');if(editorial)drawEditorial()};
+ // On editorial screens, the existing shelf/favorites buttons become global shortcuts.
+ $('nShelf').onclick=()=>editorial?showEditorial('journals'):go('shelf');
+ $('nFav').onclick=()=>editorial?showEditorial('favorites'):go('fav');
+ render();
+
 })();
 </script>
-<!-- End Wardrobe 2.7 -->
+<!-- End Wardrobe 2.7 / 2.8 -->
+
+<style id="wardrobe-editorial-v28">
+/* 2.8.1: editorial spread — no colored page shell, no image fades. */
+body.we-active{--we-paper:#f8f6f2;--we-ink:#282525;--we-muted:#726b69;--we-line:#d8d1cc;--we-accent:#8b4e59;--we-panel:#f0ece7;--we-button:#292627;--we-button-text:#fffaf6;background:var(--we-paper);color:var(--we-ink)}
+:root[data-theme=dark] body.we-active,body.we-active[data-pal=got]{--we-paper:#1d1d1f;--we-ink:#f2efeb;--we-muted:#b8b2ae;--we-line:#414043;--we-accent:#e4b7bc;--we-panel:#272729;--we-button:#e8d8d3;--we-button-text:#282426}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body.we-active{--we-paper:#1d1d1f;--we-ink:#f2efeb;--we-muted:#b8b2ae;--we-line:#414043;--we-accent:#e4b7bc;--we-panel:#272729;--we-button:#e8d8d3;--we-button-text:#282426}}
+body.we-active::before{display:none}.we-active .wrap{max-width:1180px;padding-inline:clamp(16px,3vw,36px);padding-bottom:125px}.we-active header{background:var(--we-paper);border:0;border-bottom:1px solid var(--we-line);box-shadow:none;border-radius:0;padding:7px 0;top:0;margin-top:0}.we-active header #title{font:600 11px Manrope,sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--we-muted);border:0}.we-active header h1:before{display:none}.we-active header button.ghost{background:transparent;color:var(--we-ink)}.we-active nav{width:min(96vw,590px);background:var(--we-panel);border-color:var(--we-line);box-shadow:0 6px 25px #0002}.we-active nav button{color:var(--we-muted)}.we-active nav button.on{color:var(--we-accent);background:var(--we-paper)}
+.we-editorial{padding:0;background:transparent;color:var(--we-ink);border:0;box-shadow:none;isolation:isolate}.we-mast{text-align:center;border-bottom:1px solid var(--we-line);padding:19px 0 16px;margin-bottom:24px}.we-kicker,.we-edition{display:block;color:var(--we-muted);font:600 10px/1.5 Manrope,sans-serif;letter-spacing:.17em;text-transform:uppercase}.we-mast h2{font:600 clamp(40px,9vw,100px)/.92 'Cormorant Garamond',Georgia,serif!important;letter-spacing:-.055em;margin:4px 0 8px;color:var(--we-ink)}
+.we-hero{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:'art story' 'art quick';align-items:start;gap:12px clamp(22px,5vw,70px);border:0;background:transparent;color:var(--we-ink);padding:0;min-height:0;box-shadow:none;position:relative}.we-art{grid-area:art;position:relative;overflow:hidden;aspect-ratio:5/4;display:grid;place-items:center;align-self:stretch;background:var(--we-panel);border-radius:0}.we-art:before,.we-art:after,.we-hero:after{display:none}.we-hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%;filter:none}.we-story{grid-area:story;align-self:end;max-width:none;min-width:0;padding-top:7px}.we-story h2{font:600 italic clamp(35px,5.3vw,64px)/.95 'Cormorant Garamond',Georgia,serif!important;letter-spacing:-.035em;color:var(--we-ink);margin:7px 0 10px}.we-story h3{font:600 27px/1.1 'Cormorant Garamond',Georgia,serif;margin:5px 0}.we-story p{font-size:12px;color:var(--we-muted);margin:4px 0 11px}.we-rule{display:none}
+.we-editorial button.we-action{border:1px solid var(--we-line);border-radius:0;background:transparent;color:var(--we-ink);font:600 12px/1.3 Manrope,sans-serif;min-height:37px;padding:9px 13px;white-space:normal;transition:opacity .15s,background .15s}.we-editorial button.we-action:not(.ghost){background:var(--we-button);color:var(--we-button-text);border-color:var(--we-button)}.we-editorial button.we-action:hover{opacity:.82}.we-editorial button.we-action:disabled{opacity:.4;cursor:not-allowed}.we-editorial button:focus-visible{outline:2px solid var(--we-accent);outline-offset:3px}.we-quick{grid-area:quick;display:grid;grid-template-columns:1fr 1fr;width:100%;gap:7px;align-self:start;justify-self:stretch}.we-quick .we-action:first-child{grid-column:1/-1}.we-quick .we-action{justify-content:center;text-align:center}.we-daily{display:flex;align-items:center;gap:10px;width:100%;max-width:330px;margin-top:12px;padding:7px 0;border-block:1px solid var(--we-line);border-radius:0;background:transparent;color:var(--we-ink);text-align:left;justify-content:flex-start}.we-daily img{width:53px;height:68px;object-fit:contain;background:#fff}.we-daily-copy{display:grid;gap:3px}.we-daily-copy small{color:var(--we-muted);font-size:9px;letter-spacing:.12em}.we-daily-copy strong{font:600 20px/1 'Cormorant Garamond',Georgia,serif}.we-daily-copy>span{font-size:11px;color:var(--we-accent)}
+.we-section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:32px 0 13px;padding-bottom:8px;border-bottom:1px solid var(--we-line)}.we-section-head h2,.we-panel h2{font:600 italic clamp(25px,3.8vw,40px)/1.08 'Cormorant Garamond',Georgia,serif!important;color:var(--we-ink);margin:3px 0}.we-section-head .we-action{flex:none}.we-shelf{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 5 * 13px)/6);gap:13px;overflow-x:auto;scroll-snap-type:x proximity;padding:3px 2px 10px}.we-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:16px;margin-top:16px}.we-issue,.we-fav{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;min-width:0;background:none;color:var(--we-ink);padding:0;border-radius:0;text-align:left;scroll-snap-align:start}.we-issue .w27-cover{width:100%;aspect-ratio:3/4;border:1px solid var(--we-line);border-radius:0;box-shadow:0 3px 10px #0002}.we-issue-meta{padding:7px 0 3px;display:grid;gap:4px}.we-issue strong,.we-fav strong{font:600 19px/1.1 'Cormorant Garamond',Georgia,serif;overflow-wrap:anywhere}.we-issue small,.we-model small,.we-fav small{font-size:10px;color:var(--we-muted);font-weight:500;line-height:1.3}.we-fav img{width:100%;aspect-ratio:3/4;object-fit:contain;background:var(--we-panel);border:1px solid var(--we-line);margin-bottom:6px}
+.we-panels{display:grid;grid-template-columns:1.4fr 1fr;gap:26px;margin-top:30px;align-items:start}.we-panel{min-width:0;display:flex;flex-direction:column;gap:10px;padding:13px 0 0;background:none;border:0;border-top:1px solid var(--we-line);box-shadow:none}.we-panel:first-child{grid-column:1/-1}.we-panel h2{font-size:clamp(25px,3vw,35px)!important}.we-panel p{font-size:12px;color:var(--we-muted);margin:0}.we-faces{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(90px,calc((100% - 7 * 10px)/8));overflow-x:auto;gap:10px;scroll-snap-type:x proximity}.we-model{display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:0 0 4px;gap:4px;border-radius:0;background:none;color:var(--we-ink);text-align:left;scroll-snap-align:start}.we-model img,.we-model .we-initial{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:center 25%;border:0}.we-model strong{font-size:12px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.we-initial{display:grid;place-items:center;color:var(--we-accent);font:40px Georgia,serif}.we-panel:first-child>.we-action{align-self:flex-end}.we-mood-chips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.we-mood-card{position:relative;display:grid;align-content:end;justify-content:stretch;min-width:0;aspect-ratio:1.2;background:var(--we-panel);color:var(--we-ink);overflow:hidden;padding:0;border:1px solid var(--we-line);border-radius:0;text-align:center}.we-mood-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 30%}.we-mood-card span{z-index:1;background:var(--we-paper);color:var(--we-ink);font-size:11px;padding:7px 2px;overflow-wrap:anywhere}.we-mood-card:disabled{opacity:.4;cursor:not-allowed}.we-stack{display:flex;align-items:center;justify-content:center;min-height:0;padding:9px 12px 12px;gap:0;background:transparent}.we-stack-cover{width:34%;max-width:120px;padding:0;border-radius:0;background:none;box-shadow:0 4px 14px #0003}.we-stack-cover:first-child{transform:rotate(-8deg) translateX(8px)}.we-stack-cover:nth-child(2){z-index:1;transform:translateY(-5px)}.we-stack-cover:last-child{transform:rotate(8deg) translateX(-8px)}.we-stack-cover .w27-cover{width:100%;aspect-ratio:3/4;border:1px solid var(--we-line);border-radius:0}.we-library>.we-action{width:100%}.we-footer{margin:26px 0 0;border-top:1px solid var(--we-line);padding:12px 0 0;display:flex;justify-content:space-between;align-items:center;color:var(--we-accent)}.we-empty{font-size:13px;color:var(--we-muted)}
+@media(max-width:680px){.we-active .wrap{padding-inline:13px}.we-mast{padding:14px 0;margin-bottom:15px}.we-mast .we-kicker,.we-edition{font-size:9px;letter-spacing:.1em}.we-hero{grid-template-columns:1fr;grid-template-areas:'art' 'story' 'quick';gap:12px}.we-art{aspect-ratio:1.2}.we-story{padding:0;display:block}.we-story h2{font-size:42px!important}.we-story h3{font-size:23px}.we-daily{max-width:none}.we-quick .we-action{font-size:11px;padding:9px 6px}.we-section-head{margin-top:24px}.we-section-head .we-action{font-size:10px;padding:7px;min-height:34px}.we-shelf{grid-auto-columns:43%;gap:10px}.we-panels{grid-template-columns:1fr;gap:20px;margin-top:20px}.we-faces{grid-auto-columns:28%}.we-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.we-active nav button{font-size:10px}.we-active nav .i{width:22px;height:22px}.we-mood-card{aspect-ratio:1.35}}
+@media(prefers-reduced-motion:reduce){.we-editorial button{transition:none}}
+</style>
+
+<style id="wardrobe-palettes-v29">
+/* One palette token system for regular views, editorial homepage and optional reader pages. */
+body[data-pal="got"]{--bg:#18191b;--card:#252629;--tx:#f1eee8;--mut:#b5b2ae;--ac:#c8c0b4;--ac2:#34363a;--bd:#42454a;--on:#18191b;color-scheme:dark}
+body[data-pal="cherry"]{--bg:#191719;--card:#262124;--tx:#f4e3e5;--mut:#bca9af;--ac:#df91a5;--ac2:#423039;--bd:#51404a;--on:#191719;color-scheme:dark}
+body.we-active{--we-paper:var(--bg);--we-ink:var(--tx);--we-muted:var(--mut);--we-line:var(--bd);--we-accent:var(--ac);--we-panel:var(--card);--we-button:var(--ac);--we-button-text:var(--on);background:var(--bg)}
+:root[data-theme=dark] body.we-active,body.we-active[data-pal=got],body.we-active[data-pal=cherry]{--we-paper:var(--bg);--we-ink:var(--tx);--we-muted:var(--mut);--we-line:var(--bd);--we-accent:var(--ac);--we-panel:var(--card);--we-button:var(--ac);--we-button-text:var(--on)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) body.we-active{--we-paper:var(--bg);--we-ink:var(--tx);--we-muted:var(--mut);--we-line:var(--bd);--we-accent:var(--ac);--we-panel:var(--card);--we-button:var(--ac);--we-button-text:var(--on)}}
+#thBody .wd-palette{display:grid;grid-template-columns:84px minmax(0,1fr) 18px;gap:12px;align-items:center;text-align:left;background:var(--card);color:var(--tx);border:1px solid var(--bd);padding:11px 12px;border-radius:10px;min-height:51px}
+#thBody .wd-palette.selected{border-color:var(--ac);background:var(--ac2)}.wd-swatches{display:flex;overflow:hidden;border:1px solid var(--bd);border-radius:4px;height:24px}.wd-swatches i{flex:1;display:block}.wd-palette>span:last-child{color:var(--ac)}
+/* Reader's original cream paper remains unchanged unless the alternate mode is selected. */
+body[data-journal="theme"] #det.w27-reading{--w273-paper:var(--card);background:var(--bg)}
+body[data-journal="theme"] #det.w27-reading .db{--tx:inherit;--mut:inherit;--ac:inherit;--bd:inherit;--card:inherit;--ac2:inherit;--on:inherit;background:var(--w273-paper)!important;color:var(--tx);box-shadow:none!important}
+body[data-journal="theme"] #det.w27-reading .dp{background:#fff!important}
+body[data-journal="theme"] #det.w27-reading #vImg{mix-blend-mode:normal}
+body[data-journal="theme"] #det.w27-reading .w272-article{color:var(--tx)}
+body[data-journal="theme"] #det.w27-reading .w272-field,body[data-journal="theme"] #det.w27-reading .w272-empty{color:var(--ac)}
+body[data-journal="theme"] #det.w27-reading .w27-reader-head{border-color:var(--bd)}
+body[data-journal="theme"] #det.w27-reading .db button,body[data-journal="theme"] #det.w27-reading .w273-footer button{background:transparent!important;color:var(--ac);border-color:var(--bd)}
+body[data-journal="theme"] #det.w27-reading .w273-footer{background:var(--card);color:var(--mut);border-color:var(--bd)}
+body[data-journal="theme"] #det.w27-reading.w272-editing #vDesc{background:var(--ac2);color:var(--tx);border-color:var(--bd)}
+body[data-pal=got],body[data-pal=cherry]{--w272-ribbon:linear-gradient(90deg,transparent 35%,var(--ac) 36%,var(--ac) 64%,transparent 65%)}
+body[data-pal=got] dialog::-webkit-scrollbar-thumb,body[data-pal=got] #det .db::-webkit-scrollbar-thumb,body[data-pal=cherry] dialog::-webkit-scrollbar-thumb,body[data-pal=cherry] #det .db::-webkit-scrollbar-thumb{background:var(--ac);border:4px solid transparent;background-clip:padding-box}
+
+/* Root and body use the same palette, including scrollbars, overlays and browser chrome. */
+:root[data-pal="got"],body[data-pal="got"]{--bg:#18191b;--card:#252629;--tx:#f1eee8;--mut:#b5b2ae;--ac:#c8c0b4;--ac2:#34363a;--bd:#42454a;--on:#18191b;color-scheme:dark}
+:root[data-pal="cherry"],body[data-pal="cherry"]{--bg:#191719;--card:#262124;--tx:#f4e3e5;--mut:#bca9af;--ac:#df91a5;--ac2:#423039;--bd:#51404a;--on:#191719;color-scheme:dark}
+:root[data-pal="got"],:root[data-pal="cherry"]{background:var(--bg);--w272-ribbon:linear-gradient(90deg,transparent 35%,var(--ac) 36%,var(--ac) 64%,transparent 65%);scrollbar-color:var(--ac) transparent}
+:root[data-pal="got"]::-webkit-scrollbar-thumb,:root[data-pal="cherry"]::-webkit-scrollbar-thumb{background:var(--ac);border:4px solid transparent;background-clip:padding-box}
+body[data-pal="got"] dialog,body[data-pal="cherry"] dialog,body[data-pal="got"] #det .db,body[data-pal="cherry"] #det .db{scrollbar-color:var(--ac) transparent}
+body[data-pal="got"] .dp .ov,body[data-pal="cherry"] .dp .ov{color:var(--ac);background:var(--card)}
+body[data-pal="got"] .w27-cover:not([data-fit="crop"]),body[data-pal="cherry"] .w27-cover:not([data-fit="crop"]){background:var(--card)}
+body[data-journal="theme"] #det.w27-reading .dp .ov.r,body[data-journal="theme"] #det.w27-reading .dp #wdZoomBtn{background:var(--card);color:var(--ac);border-color:var(--bd)}
+body[data-journal="theme"] #det.w27-reading .w27-reader-nav button{color:var(--ac);border-color:var(--bd)}
+body[data-journal="theme"] #det.w27-reading .w272-edit-toggle{color:var(--ac);border-color:var(--bd)}
+body[data-journal="theme"] #det.w27-reading .w272-rail{background:linear-gradient(90deg,transparent 35%,var(--ac) 36%,var(--ac) 64%,transparent 65%)}
+</style>
+<style id="wardrobe-editorial-image-fill">
+/* Fill editorial image frames without changing the saved images or reader layout. */
+.we-editorial .we-fav img{background:#fff!important;object-fit:contain;object-position:center;display:block}
+.we-editorial .we-issue .w27-cover,.we-editorial .we-stack-cover .w27-cover{background:#fff!important;overflow:hidden}
+.we-editorial .we-issue .w27-cover .w272-front,.we-editorial .we-stack-cover .w27-cover .w272-front{width:100%;height:100%;object-fit:cover!important;object-position:center 25%}
+.we-editorial .we-issue .w27-cover .w272-back,.we-editorial .we-stack-cover .w27-cover .w272-back{display:none!important}
+</style>
 </body>
 </html>
