@@ -128,6 +128,24 @@
   {
    "id": "c1796902647041",
    "name": "AssoC",
+   "char": "ch1",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 111,
+    "titleY": 84,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 85,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1796902647041-1796903855218.png"
+   }
+  },
+  {
+   "id": "c1796903582286",
+   "name": "Selebrate",
    "char": "ch1"
   }
  ],
@@ -971,9 +989,145 @@
    "fav": false,
    "name": "Turbo Riot",
    "naiPrompt": "black ribbed cropped tank top, low-rise washed black oversized baggy jeans, 1.4::curved cobalt-blue and metallic silver racing panels on trouser thighs::, extra-long stacked trouser hems, cropped cobalt-blue sleeveless racing vest, structured extended shoulders, reflective silver shoulder panels, metallic silver edge trim, assorted motorsport patches, open-front vest, black and silver chunky athletic sneakers, sculptural sneaker soles, black leather buckle choker, oversized circular silver filigree earrings, black fingerless leather gloves, layered black leather and cobalt-blue racing belts, oversized rectangular silver belt buckle, 1.4::circular red mechanical taillight ornaments attached to hip belt::, narrow blue wraparound sunglasses, voluminous windswept hairstyle, outward-swept side strands, tousled bangs, cool smoky eyeshadow"
+  },
+  {
+   "id": "i1796903648479",
+   "cat": "c1796903582286",
+   "desc": "An elegant Japanese-inspired ensemble featuring a black satin wrap top with a deep V-neckline and flowing charcoal pleated hakama. A wide dusty mauve obi is secured with a thick gray braided cord, finished with decorative knots and hanging tassels. A translucent muted lavender robe with delicate silver botanical embroidery, oversized draped sleeves and an extended floor-length train creates a refined ceremonial silhouette. Charcoal tabi socks and natural wooden geta with lavender straps complement the subdued palette. Accessories include a black buckle choker, long silver tassel earrings, dark beaded bracelets, silver rings and a closed black folding fan. Loosely side-parted styling and muted mauve eye makeup complete the ensemble.",
+   "img": "images/i1796903648479.jpg",
+   "fav": false,
+   "name": "Violet Reverie",
+   "naiPrompt": "black satin wrap top, deep overlapping v-neckline, charcoal ankle-length pleated hakama, wide dusty mauve obi, layered fabric waistband, thick gray braided obi cord, decorative rope knot, long dangling gray tassels, sheer dusty lavender floor-length kimono robe, delicate silver botanical embroidery, long flowing train, oversized draped kimono sleeves, asymmetrical pointed sleeve hems, charcoal tabi, natural wooden geta, muted lavender sandal straps, black leather buckle choker, long silver tassel earrings, dark beaded bracelets, silver rings, closed black folding fan, loose side-parted hairstyle, softly swept face-framing strands, muted mauve eyeshadow, subtle eyeliner, muted rose lipstick"
+  },
+  {
+   "id": "i1796903648480",
+   "cat": "c1796903582286",
+   "desc": "A celestial-inspired ensemble combining a glossy midnight-blue halter top with fitted navy short shorts and a wide lavender satin obi. A golden eight-pointed star brooch and dangling pastel paper charms decorate the waistband. A translucent midnight-blue robe patterned with delicate constellations and tiny shimmering stars drapes below the shoulders, forming oversized folded sleeves and an asymmetrical trailing hem. Charcoal knee-high tabi socks and glossy black platform geta with lavender straps reinforce the Japanese-inspired silhouette. A black buckle choker, golden star hairpins, delicate jewelry and shimmering lavender-blue eye makeup complete the nocturnal aesthetic.",
+   "img": "images/i1796903648480.jpg",
+   "fav": false,
+   "name": "Midnight Constellation",
+   "naiPrompt": "glossy midnight-blue high-neck halter top, open shoulders, fitted navy high-waisted short shorts, wide lavender satin obi, layered obi folds, golden eight-pointed star obi brooch, dangling pastel pink lavender and yellow paper charms, sheer midnight-blue off-shoulder kimono robe, 1.4::delicate constellation patterns, scattered tiny silver stars on translucent fabric::, asymmetrical trailing robe hems, oversized folded sleeves, angular sleeve folds, charcoal knee-high tabi socks, delicate lace sock edging, glossy black platform geta, lavender sandal straps, black leather buckle choker, delicate gold bracelets, gemstone rings, small golden star hairpins, loose tousled hairstyle, airy face-framing bangs, shimmering lavender-blue eyeshadow, celestial eye makeup, muted berry lipstick"
+  },
+  {
+   "id": "i1796903648481",
+   "cat": "c1796903582286",
+   "desc": "A soft spring streetwear ensemble featuring a fitted ivory ribbed crop tank and oversized light-wash blue jeans decorated with delicate pink cherry blossom appliqués along one outer leg. A wide pale blue-gray studded belt with a sculptural silver floral buckle accents the waist. An airy blush-pink kimono cardigan with broad draped sleeves and an asymmetrical cascading hem adds a romantic layer. Pale pink thong sandals, a structured ivory shoulder bag, translucent pink bracelets and floral silver jewelry complement the pastel palette. A narrow black choker, scattered cherry blossom hair clips and soft pink eye makeup complete the delicate styling.",
+   "img": "images/i1796903648481.jpg",
+   "fav": false,
+   "name": "Sakura Daydream",
+   "naiPrompt": "ivory ribbed cropped tank top, scoop neckline, low-rise light-wash blue oversized wide-leg jeans, faded denim, stacked trouser hems, 1.3::pink cherry blossom appliques along one outer trouser seam::, sheer blush-pink open-front kimono cardigan, asymmetrical cascading hem, lightweight translucent fabric, oversized flowing kimono sleeves, pale pink flat thong sandals, ivory sandal soles, thin black studded choker, silver floral earrings, silver flower rings, stacked translucent pink bracelets, wide pale blue-gray studded leather belt, sculptural silver cherry blossom belt buckle, small structured ivory flap shoulder bag, scattered pink and white cherry blossom hair clips, softly tousled hairstyle, loose face-framing bangs, pastel pink eyeshadow, subtle pink blush, muted rose lipstick"
+  },
+  {
+   "id": "i1796903648482",
+   "cat": "c1796903582286",
+   "desc": "A traditional Japanese formal ensemble featuring a black kimono with a contrasting ivory inner collar, paired with silver-gray vertically striped pleated hakama. A structured black haori displays white circular family crests across the chest and delicate silver-white floral embroidery near the lower front panels. A thick white braided haori cord with a fluffy central ornament and hanging tassels secures the outer garment. White tabi socks, pale zori sandals and a closed folding fan maintain the restrained ceremonial aesthetic. An ornate black choker, subtle silver jewelry and a delicate white blossom hair ornament introduce a contemporary decorative touch. Side-parted styling and soft charcoal eye makeup complete the look.",
+   "img": "images/i1796903648482.jpg",
+   "fav": false,
+   "name": "Winter Mon",
+   "naiPrompt": "traditional black formal kimono, contrasting ivory inner kimono collar, silver-gray vertically pinstriped pleated hakama, ankle-length hakama, silver-gray folded obi waistband, black formal haori, 1.3::white circular Japanese family crests on both sides of chest::, silver-white floral embroidery along lower haori panels, open-front haori, wide traditional kimono sleeves, pale sleeve lining, white tabi, ivory zori sandals, white sandal straps, dark sandal soles, ornate black filigree choker, silver rings, thick white braided haori cord, large fluffy white central pom-pom, dangling white tassels, closed silver-gray folding fan tucked into obi, delicate white blossom hair ornament, side-parted hairstyle, softly swept bangs, charcoal eyeshadow, muted plum lipstick"
+  },
+  {
+   "id": "i1796903648483",
+   "cat": "c1796903582286",
+   "desc": "A sharply tailored punk-rock ensemble consisting of a fitted ivory ribbed crop tank, a loosely hanging narrow black necktie and low-rise black flared trousers patterned with deep red windowpane checks. A cropped glossy black leather biker jacket features exaggerated pointed shoulders, contrasting ivory lapels, silver zipper hardware and a large white rose boutonniere. A wide black leather belt covered in square silver studs is fastened with an ornate oval buckle. Black fingerless leather gloves and pointed glossy black shoes reinforce the rebellious tailoring. A chunky black buckle choker, subtle silver earrings, tousled side-swept styling and smoky eye makeup complete the outfit.",
+   "img": "images/i1796903648483.jpg",
+   "fav": false,
+   "name": "Punk Valentine",
+   "naiPrompt": "fitted ivory ribbed crop tank top, low-rise black flared trousers with deep red windowpane plaid, extra-long stacked trouser hems, cropped glossy black leather biker jacket, sharply structured pointed shoulders, 1.3::oversized contrasting ivory leather lapels::, silver zipper details, silver snap buttons, long fitted leather sleeves, pointed black patent leather shoes, chunky black leather buckle choker, silver earrings, loosely hanging narrow black necktie, large ivory rose boutonniere on lapel, wide black leather belt with multiple rows of square silver studs, ornate oval silver belt buckle, black leather fingerless gloves, tousled side-swept hairstyle, textured asymmetrical bangs, charcoal smoky eyeshadow, smudged eyeliner, muted rose lipstick"
+  },
+  {
+   "id": "i1796903648484",
+   "cat": "c1796903582286",
+   "desc": "A regal Chinese-inspired ensemble centered on a deep crimson silk tunic with a high Mandarin collar, traditional horizontal frog closures and elaborate antique-gold dragon embroidery across the chest, shoulders and split lower panels. A matching crimson sash defines the waist, with intricate Chinese decorative knots, beads and long golden tassels suspended from one hip. Flowing black wide-leg satin trousers and embroidered black cloth shoes balance the richly decorated upper garment. Golden bracelets, jade rings, a black choker with a circular jade pendant and an ornate golden hairpin complement the imperial palette. Asymmetrical side-swept styling and warm golden eye makeup complete the ensemble.",
+   "img": "images/i1796903648484.jpg",
+   "fav": false,
+   "name": "Imperial Vermilion",
+   "naiPrompt": "deep crimson silk Chinese-style tunic, high Mandarin collar, horizontal antique-gold frog closures, 1.4::intricate antique-gold Chinese dragon embroidery across chest shoulders and lower tunic panels::, ornamental cloud embroidery, split-front thigh-length tunic panels, asymmetrical crimson fabric tail, matching crimson waist sash, black satin extra-wide-leg trousers, flowing fabric, pooling trouser hems, loose three-quarter-length crimson sleeves, gathered sleeve cuffs, black embroidered Chinese cloth shoes, black choker with circular green jade pendant, antique-gold cuff bracelet, thin golden bangle, jade gemstone rings, elaborate crimson Chinese decorative knots hanging from waist, dangling beads, long golden silk tassels, ornate golden hairpin, asymmetrical side-swept hairstyle, loose face-framing strands, golden eyeshadow, warm reddish eyeliner, muted nude lipstick"
+  },
+  {
+   "id": "i1796903648485",
+   "cat": "c1796903582286",
+   "desc": "An unconventional bridal ensemble featuring a strapless ivory brocade corset with structured boning, delicate metallic embroidery and a fitted pointed waist. Matching low-rise ivory satin short shorts are paired with sheer white thigh-high stockings secured by decorative double garter straps and silver clasps. An exceptionally long translucent ivory bridal veil cascades behind the outfit into a sweeping floor-length train. Pointed ivory ankle boots, elaborate layered silver wrist jewelry, delicate rings and long crystal earrings maintain the pale ceremonial palette. A contrasting black buckle choker adds a subtle gothic accent. Pearl-decorated tousled styling and shimmering bridal eye makeup complete the romantic appearance.",
+   "img": "images/i1796903648485.jpg",
+   "fav": false,
+   "name": "Ivory Vow",
+   "naiPrompt": "strapless ivory brocade overbust corset, structured corset boning, delicate silver floral embroidery, pointed corset waist, front corset fastening, low-rise ivory satin short shorts, fitted tailored shorts, 1.4::extra-long translucent ivory bridal veil, sweeping floor-length veil train::, delicate embroidered veil edging, sheer white thighhighs, opaque white stocking bands, double ivory thigh garter straps, silver garter clasps, pointed ivory satin ankle boots, fitted boot shafts, black leather buckle choker, long crystal dangling earrings, layered ornate silver wrist cuffs, delicate silver chains around wrists, silver gemstone rings, scattered pearl hair ornaments, tousled romantic hairstyle, soft asymmetrical bangs, shimmering pale eyeshadow, soft pink eye makeup, muted rose lipstick"
+  },
+  {
+   "id": "i1796903648486",
+   "cat": "c1796903582286",
+   "desc": "A dramatic gothic evening suit combining a sheer black high-neck floral lace top with tailored charcoal wide-leg trousers. A sharply structured black cropped tailcoat features exaggerated shoulders, pointed lapels and a deep burgundy rose boutonniere with dangling silver ornaments. A sculptural black leather corset belt with elaborate silver clasps defines the waist. Long split coat tails reveal a rich burgundy satin lining and extend into a sweeping train. Black floral lace gloves and glossy pointed ankle boots with slender heels complete the silhouette. An ornate black choker, silver earrings, gemstone rings and deep gothic makeup reinforce the dark romantic aesthetic.",
+   "img": "images/i1796903648486.jpg",
+   "fav": false,
+   "name": "Funeral Rose",
+   "naiPrompt": "sheer black high-neck floral lace top, charcoal tailored wide-leg trousers, angular open hip panels, structured black cropped tailcoat, exaggerated pointed shoulders, sharp black lapels, 1.4::long split black coat tails with deep burgundy satin lining, sweeping floor-length train::, wide black leather underbust corset belt, ornate symmetrical silver filigree clasps, layered buckle straps, long fitted black sleeves, pointed sleeve cuffs, exposed lace cuffs, black floral lace gloves, pointed black patent leather ankle boots, slender high heels, ornate black choker with silver hardware, long silver earrings, dark gemstone rings, deep burgundy rose boutonniere, dangling silver lapel ornaments, softly side-parted hairstyle, swept face-framing bangs, intense charcoal smoky eyeshadow, black lipstick"
+  },
+  {
+   "id": "i1796903648487",
+   "cat": "c1796903582286",
+   "desc": "A sophisticated ivory formal suit featuring a fitted double-breasted blazer with exaggerated angular shoulders, broad peaked satin lapels and a deeply plunging neckline worn without an undershirt. Matching high-waisted tailored trousers have a subtle flare and elongated hems. A narrow coordinating ivory belt creates a seamless transition between the jacket and trousers. A white floral boutonniere with delicate silver chains decorates one lapel, while pointed ivory dress shoes maintain the monochromatic champagne palette. A silver wristwatch, understated rings, long earrings and a contrasting black choker provide refined accents. Loosely swept styling and warm neutral makeup complete the ceremonial look.",
+   "img": "images/i1796903648487.jpg",
+   "fav": false,
+   "name": "Champagne Ceremony",
+   "naiPrompt": "ivory champagne-colored fitted double-breasted blazer, deep plunging neckline, no undershirt, broad ivory satin peaked lapels, exaggerated angular padded shoulders, matching ivory blazer buttons, high-waisted ivory tailored flared trousers, elongated trouser hems, narrow matching ivory leather belt, rectangular ivory belt buckle, long fitted blazer sleeves, buttoned sleeve cuffs, pointed ivory leather dress shoes, low heels, thin black leather choker, long silver dangling earrings, silver wristwatch, delicate silver rings, white floral boutonniere, dangling silver lapel chains, softly tousled side-swept hairstyle, loose face-framing strands, warm taupe eyeshadow, subtle brown eyeliner, muted nude lipstick"
+  },
+  {
+   "id": "i1796903648488",
+   "cat": "c1796903582286",
+   "desc": "A luminous ivory-and-gold ensemble featuring a draped satin sleeveless top with a soft cowl neckline and reflective metallic gold short shorts. A structured ivory underbust corset is decorated with a golden sunburst ornament and delicate connecting chains. Detached sheer ivory sleeves create billowing asymmetrical drapes, with an exceptionally long translucent fabric panel trailing from one side. Sheer ivory knee-high socks with delicate crossing bands are paired with pointed ivory mid-calf boots featuring metallic gold toe caps and slender golden heels. Long golden earrings, fine hand chains, an ivory gathered handbag and a black choker complete the accessories. A golden celestial hair ornament and soft metallic eye makeup emphasize the solar theme.",
+   "img": "images/i1796903648488.jpg",
+   "fav": false,
+   "name": "Solar Divinity",
+   "naiPrompt": "ivory satin sleeveless draped top, soft cowl neckline, metallic gold high-waisted short shorts, reflective gold fabric, structured ivory underbust corset, visible corset boning, pointed corset hem, 1.3::golden sunburst corset ornament with delicate gold chains::, detached sheer ivory sleeves, oversized billowing fabric drapes, asymmetrical sleeve lengths, long translucent fabric panel trailing from one sleeve, sheer ivory knee-high socks, delicate crisscross leg bands, ivory pointed mid-calf boots, metallic gold toe caps, slender golden high heels, decorative boot side buttons, black leather buckle choker, long golden sunburst earrings, delicate gold rings, fine gold hand chains, small ivory gathered drawstring handbag, thin gold bag chain, golden celestial hair ornament, softly tousled side-swept hairstyle, shimmering champagne eyeshadow, golden inner corner highlights, muted nude lipstick"
+  },
+  {
+   "id": "i1796903648489",
+   "cat": "c1796903582286",
+   "desc": "A luxurious winter evening ensemble featuring a sharply tailored forest-green wrap blazer with exaggerated angular shoulders and a deeply plunging neckline. Rich burgundy satin inner lapels contrast with delicate antique-gold botanical embroidery along the outer lapels. A layered dark green satin sash defines the waist, decorated with a cluster of mistletoe leaves, white berries and hanging green ribbons. Flowing black wide-leg trousers and pointed glossy black dress shoes complete the elegant silhouette. Black leather gloves embellished with ornamental rings, a narrow black choker, golden earrings and a delicate botanical hair ornament introduce additional refined details. Side-swept styling and muted green smoky eye makeup complement the rich seasonal palette.",
+   "img": "images/i1796903648489.jpg",
+   "fav": false,
+   "name": "Evergreen Aristocrat",
+   "naiPrompt": "dark forest-green fitted wrap blazer, deep plunging neckline, no undershirt, exaggerated angular shoulders, broad peaked lapels, burgundy satin inner lapels, delicate antique-gold botanical embroidery along outer lapels, black high-waisted wide-leg trousers, flowing satin fabric, extra-long stacked trouser hems, layered forest-green satin waist sash, long fitted blazer sleeves, narrow burgundy cuff trim, pointed black patent leather dress shoes, black leather buckle choker, ornate gold dangling earrings, black leather gloves, ornamental gold rings with red gemstones, 1.3::mistletoe waist ornament with green leaves and clusters of white berries::, hanging dark green ribbons, delicate golden botanical hair ornament, loose side-swept hairstyle, asymmetrical face-framing bangs, muted forest-green smoky eyeshadow, subtle dark eyeliner, muted rose lipstick"
+  },
+  {
+   "id": "i1796903648490",
+   "cat": "c1796903582286",
+   "desc": "A cozy vintage-inspired autumn ensemble combining a fitted ivory ribbed crop tank with a cropped chocolate-brown knitted cardigan. The cardigan features a V-neckline, traditional button closures and elaborate cream Nordic-inspired geometric floral patterns across the shoulders and upper chest. Low-rise burgundy-and-brown tartan trousers have a relaxed straight-to-wide-leg cut and elongated hems. Layered brown leather belts with antique brass hardware and an ornate floral buckle accent the waist. Burgundy ribbed socks, dark brown leather loafers, a vintage brown shoulder bag and a fringed wine-red knitted scarf reinforce the warm seasonal aesthetic. Narrow oval glasses, amber gemstone rings, golden earrings and a black choker complete the accessories. Softly tousled styling and warm brown eye makeup finish the outfit.",
+   "img": "images/i1796903648490.jpg",
+   "fav": false,
+   "name": "Autumn Scholar",
+   "naiPrompt": "ivory ribbed cropped tank top, scoop neckline, low-rise burgundy and brown tartan plaid trousers, relaxed wide-leg cut, elongated stacked trouser hems, cropped chocolate-brown knitted cardigan, v-neck cardigan, front button closures, 1.3::cream Nordic geometric floral jacquard patterns across chest and shoulders::, long slightly loose knitted sleeves, wide ribbed brown cuffs, burgundy ribbed socks, dark brown leather loafers, low block heels, thin black leather choker, gold earrings, ornate amber gemstone rings, layered brown leather belts, antique brass studs, ornate floral brass belt buckle, small vintage brown leather shoulder bag, long burgundy knitted scarf with fringed ends, narrow oval brown-framed glasses, softly tousled hairstyle, loose irregular bangs, warm brown eyeshadow, muted brownish rose lipstick"
+  },
+  {
+   "id": "i1796903648491",
+   "cat": "c1796903582286",
+   "desc": "A glamorous black evening ensemble featuring a sheer high-neck floral mesh top beneath a sharply structured cropped black satin blazer. One shoulder and lapel are embellished with cascading silver crystals and rhinestones, creating a striking asymmetrical ornament. Tailored black flared trousers feature broad sparkling silver embellished stripes running along the outer seams. A glossy black leather belt with an intricate circular silver filigree buckle accents the waist. Pointed black patent leather boots with block heels maintain the streamlined silhouette. An industrial black buckle choker, ornate silver earrings, gemstone rings, a delicate bracelet and an oversized silver wristwatch complete the accessories. Voluminous side-swept styling and shimmering charcoal eye makeup emphasize the sophisticated glam-rock aesthetic.",
+   "img": "images/i1796903648491.jpg",
+   "fav": false,
+   "name": "Diamond Decadence",
+   "naiPrompt": "sheer black high-neck floral mesh top, black floral lace patterns, tailored black satin flared trousers, 1.4::wide silver rhinestone-encrusted stripes along outer trouser seams::, narrow metallic silver piping, cropped black satin blazer, exaggerated angular shoulders, black peaked lapels, 1.4::asymmetrical cascading silver crystal and rhinestone embellishments on one shoulder and lapel::, fitted three-quarter-length blazer sleeves, pointed black patent leather ankle boots, block heels, wide black leather choker with multiple silver buckles, ornate silver earrings, oversized round silver wristwatch, delicate silver bracelet, silver gemstone rings, glossy black leather belt, large circular silver filigree belt buckle, voluminous swept-back hairstyle, asymmetrical side-swept bangs, shimmering charcoal smoky eyeshadow, silver eye highlights, muted plum lipstick"
+  },
+  {
+   "id": "i1796903648492",
+   "cat": "c1796903582286",
+   "desc": "A luxurious winter gothic ensemble combining a fitted sheer black floral lace top with a scalloped V-neckline and high-waisted black tailored short shorts. A cropped deep burgundy velvet military-inspired jacket features structured shoulders, decorative antique-gold buttons and an extravagant ivory fur collar with matching fluffy cuffs. A wide structured black leather corset belt with an elaborate golden filigree centerpiece defines the waist. Sheer black tights and glossy knee-high black leather boots with angular toes complete the silhouette. Black fingerless gloves, red gemstone rings, ornate golden earrings and a compact burgundy shoulder bag with a delicate metallic chain reinforce the festive palette. A layered black buckle choker, softly tousled styling and rich burgundy eye makeup complete the dark romantic look.",
+   "img": "images/i1796903648492.jpg",
+   "fav": false,
+   "name": "Burgundy Noel",
+   "naiPrompt": "fitted sheer black floral lace top, scalloped lace v-neckline, high-waisted black tailored short shorts, wide structured black leather corset belt, 1.3::ornate antique-gold symmetrical filigree corset buckle::, decorative belt studs, cropped deep burgundy velvet military-style jacket, structured angular shoulders, double rows of decorative antique-gold buttons, 1.3::oversized fluffy ivory fur collar, matching ivory fur sleeve cuffs::, long fitted burgundy velvet sleeves, sheer black pantyhose, glossy black leather knee boots, angular pointed boot toes, black leather buckle choker, ornate gold dangling earrings, red gemstone rings, black leather fingerless gloves, small structured burgundy shoulder bag, delicate metallic bag chain, softly tousled center-parted hairstyle, outward-curled face-framing strands, deep burgundy smoky eyeshadow, dark eyeliner, wine-red lipstick"
   }
  ],
  "looks": [],
- "trash": [],
+ "trash": [
+  {
+   "id": "i1796903648478",
+   "cat": "c1796903582286",
+   "desc": "",
+   "img": "images/i1796903648478.jpg",
+   "fav": false,
+   "deletedAt": 1796903655306,
+   "deletedCatName": "Харуки · Selebrate"
+  }
+ ],
  "drafts": []
 }
