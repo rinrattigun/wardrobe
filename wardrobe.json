@@ -1,24 +1,115 @@
 {
+ "chars": [
+  {
+   "id": "ch1",
+   "name": "Харуки",
+   "desc": "",
+   "img": "images/ch1_1796825936544.jpg"
+  },
+  {
+   "id": "ch1796825951320",
+   "name": "Хаска",
+   "desc": "",
+   "img": ""
+  }
+ ],
  "cats": [
   {
    "id": "c1793884057702",
-   "name": "Дефолт"
+   "name": "Дефолт",
+   "char": "ch1"
   },
   {
    "id": "c1793885559384",
-   "name": "Азия"
+   "name": "Азия",
+   "char": "ch1"
   },
   {
    "id": "c1793886127697",
-   "name": "Дарк"
+   "name": "Дарк",
+   "char": "ch1"
   },
   {
    "id": "c1795267839586",
-   "name": "Кай"
+   "name": "Кай",
+   "char": "ch1"
   },
   {
    "id": "c1795268501731",
-   "name": "Парад"
+   "name": "Парад",
+   "char": "ch1"
+  },
+  {
+   "id": "c1796825962204",
+   "name": "JJK",
+   "char": "ch1796825951320",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 145,
+    "titleY": 80,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 35,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1796825962204-1796900687659.png"
+   }
+  },
+  {
+   "id": "c1796826903834",
+   "name": "EVA",
+   "char": "ch1796825951320",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 82,
+    "titleInk": "#5cff67",
+    "titleAlign": "center",
+    "coverShade": 35,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1796826903834-1796900692358.png"
+   }
+  },
+  {
+   "id": "c1796828173304",
+   "name": "BNHA",
+   "char": "ch1796825951320",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 145,
+    "titleY": 74,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 74,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1796828173304-1796900696115.png"
+   }
+  },
+  {
+   "id": "c1796828934653",
+   "name": "NARUTO",
+   "char": "ch1796825951320",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 126,
+    "titleY": 78,
+    "titleInk": "#f2841c",
+    "titleAlign": "center",
+    "coverShade": 77,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1796828934653-1796900700257.png"
+   }
   }
  ],
  "items": [
@@ -301,6 +392,443 @@
    "desc": "oversized white kimono robe, deep V-neckline, overlapping front panels, wide translucent bishop sleeves, loose flowing sleeves, dark burgundy inner collar, intricate red floral embroidery, embroidered fabric panels, layered white and burgundy robes, wide decorative silver waist belt, ornate metal chain belt, multiple dangling chains, red fabric tassels, long flowing white hakama trousers, layered red waist sash, black platform sandals",
    "img": "images/i1795269180829.jpg",
    "fav": false
+  },
+  {
+   "id": "i1796826664638",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664638.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664639",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664639.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664640",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664640.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664641",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664641.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664642",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664642.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664643",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664643.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664644",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664644.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664645",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664645.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664646",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664646.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664647",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664647.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664648",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664648.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664649",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664649.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664650",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664650.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664651",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664651.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664652",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664652.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664653",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664653.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796826664654",
+   "cat": "c1796825962204",
+   "desc": "",
+   "img": "images/i1796826664654.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332305",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332305.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332306",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332306.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332307",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332307.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332308",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332308.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332309",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332309.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332310",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332310.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332311",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332311.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332312",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332312.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332313",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332313.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332314",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332314.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332315",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332315.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332316",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332316.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332317",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332317.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332318",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332318.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796827332319",
+   "cat": "c1796826903834",
+   "desc": "",
+   "img": "images/i1796827332319.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227414",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227414.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227415",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227415.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227416",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227416.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227417",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227417.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227418",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227418.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227419",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227419.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227420",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227420.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227421",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227421.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227422",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227422.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227423",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227423.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828227424",
+   "cat": "c1796828173304",
+   "desc": "",
+   "img": "images/i1796828227424.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965582",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965582.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965583",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965583.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965584",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965584.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965585",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965585.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965586",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965586.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965587",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965587.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965588",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965588.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965589",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965589.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965590",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965590.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965591",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965591.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965592",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965592.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965593",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965593.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965594",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965594.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965595",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965595.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965596",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965596.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965597",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965597.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965598",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965598.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965599",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965599.jpg",
+   "fav": false
+  },
+  {
+   "id": "i1796828965600",
+   "cat": "c1796828934653",
+   "desc": "",
+   "img": "images/i1796828965600.jpg",
+   "fav": false
   }
- ]
+ ],
+ "looks": [],
+ "trash": [],
+ "drafts": []
 }
