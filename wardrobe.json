@@ -22,7 +22,21 @@
   {
    "id": "c1793885559384",
    "name": "Азия",
-   "char": "ch1"
+   "char": "ch1",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 125,
+    "titleY": 71,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 85,
+    "showTop": true,
+    "showBottom": true,
+    "title": "ASIAN",
+    "coverImage": "images/mag-c1793885559384-1796902080299.png"
+   }
   },
   {
    "id": "c1793886127697",
@@ -241,7 +255,7 @@
   },
   {
    "id": "i1793886812854",
-   "cat": "c1793885559384",
+   "cat": "c1793886127697",
    "desc": "traditional Japanese black kimono, black inner kimono with overlapping V-shaped collar, white under-collar visible at neckline, long black outer haori, oversized wide sleeves, loose flowing fabric, floor-length black haori, open front, layered black robes, subtle textured fabric, traditional Japanese family crest emblems, small white circular kamon symbols on chest and sleeves, black and gray striped hakama trousers, high-waisted pleated hakama, fine vertical alternating gray and black stripes, wide traditional obi belt, layered gray striped waist sash, large fluffy white waist ornament, white ornamental pom-pom attached to the front of the obi, long white tassel hanging from waist ornament, traditional Japanese sandals, black wooden geta sandals, white tabi socks, holding a folded white sensu fan, long narrow folding fan with pale wooden ribs, white tassel attached to fan, black circular ear gauges, minimal silver accessories",
    "img": "images/i1793886812854.jpg",
    "fav": false
