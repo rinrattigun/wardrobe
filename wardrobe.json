@@ -849,100 +849,128 @@
   {
    "id": "i1796902925994",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A dramatic gothic ensemble featuring a sheer black high-neck top with intricate floral lace, cuffed leather shorts and a structured underbust corset adorned with sculptural silver vertebrae. A flowing translucent black robe with velvet lapels, distressed hems and crimson floral embroidery creates an elongated silhouette. Sheer thigh-high stockings and glossy knee-high leather boots with block heels complete the outfit. Accessories include lace fingerless gloves, ornate silver earrings, an hourglass pendant, a black choker, silver rings and a small gathered leather handbag. Tousled side-swept styling, smoky eyeshadow and dark lipstick emphasize the gothic aesthetic.",
    "img": "images/i1796902925994.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Gothic Widow",
+   "naiPrompt": "black sheer high-neck floral lace top, black leather cuffed short shorts, structured black leather underbust corset, 1.4::silver spine-shaped corset fastening, curved skeletal waist ornament::, sheer black floor-length robe, black velvet lapels, trailing fabric, asymmetrical draped sleeves, tattered hems, dark red floral embroidery on one sleeve, black lace fingerless gloves, sheer black thighhighs, wide stocking bands, black patent leather knee boots, block heels, black choker with silver ornament, long hourglass pendant necklace, ornate silver dangling earrings, silver rings, small black gathered leather handbag, tousled layered hairstyle, side-swept bangs, smoky eyeshadow, dark lipstick"
   },
   {
    "id": "i1796902925995",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "An elegant East Asian-inspired ensemble combining a glossy black sleeveless high-neck top with intricate golden dragon embroidery and flowing charcoal wide-leg trousers. A layered emerald obi is secured with an elaborate golden dragon buckle, braided cords and dangling jade ornaments. A translucent dark teal robe drapes asymmetrically over one shoulder, featuring oversized sleeves, embroidered dragons, golden wave motifs and a sweeping train. Dark teal tabi socks and black wooden geta with golden straps complement the elaborate jewelry, including a jade pendant choker, golden earrings, bracelets and sculptural claw rings. Side-swept styling with a decorative golden hair ornament and teal eye makeup completes the look.",
    "img": "images/i1796902925995.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Jade Dragon",
+   "naiPrompt": "black glossy sleeveless high-neck fitted top, gold dragon embroidery on top, charcoal wide-leg pleated trousers, layered emerald green obi, 1.4::ornate golden dragon obi buckle::, braided emerald waist cords, dangling jade beads, white gemstone pendants, sheer dark teal floor-length kimono robe, asymmetrical off-shoulder robe, trailing fabric, oversized kimono sleeves, 1.3::gold dragon embroidery, golden and teal wave patterns on sleeve ends::, dark teal tabi, black wooden geta, gold patterned sandal straps, black choker with jade pendant, gold dangling earrings, gold bracelets, elongated golden claw rings, gold filigree hair ornament, side-swept hairstyle, exposed temple, teal eyeshadow, dark eyeliner"
   },
   {
    "id": "i1796902925996",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A dark ceremonial ensemble featuring a sleeveless ivory wrap top with a plunging neckline, paired with long black pleated hakama. A deep crimson obi wrapped with thick ivory braided rope defines the waist. An oversized black haori with burgundy lining is decorated with dramatic layered black feathers across the shoulders. A red tengu mask, black feather ornament, white pom-poms and hanging crimson cords form an elaborate waist accessory. Black tabi socks and wooden geta with dark red straps complete the traditional silhouette. A narrow black choker, long earrings, dark beaded bracelets and rings complement the asymmetrical hairstyle and theatrical red-and-black eye makeup.",
    "img": "images/i1796902925996.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Black Tengu",
+   "naiPrompt": "ivory sleeveless wrap top, deep v-neck, black ankle-length pleated hakama, wide dark crimson obi, thick ivory braided rope belt, oversized black haori, burgundy robe lining, 1.4::dramatic layered black feather shoulder ornaments::, wide kimono sleeves, pointed sleeve hems, black tabi, black wooden geta, dark red sandal straps, thin black choker with silver hardware, long dangling earrings, dark beaded bracelets, silver rings, 1.4::red tengu mask attached to obi, black feather fan waist ornament, dangling white pom-poms, long crimson cords::, tousled side-swept hairstyle, asymmetrical bangs, red eyeshadow, black vertical eyeliner streaks beneath one eye"
   },
   {
    "id": "i1796902925997",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A refined monochromatic ceremonial outfit consisting of an ivory satin wrap top, flowing silver-gray pleated hakama and a pale icy-blue satin obi. An elaborate silver chrysanthemum-shaped brooch decorates the layered waistband. A translucent ivory robe with oversized sleeves, delicate silver botanical embroidery and an extended floor-length train surrounds the ensemble. White tabi socks and pale wooden geta maintain the soft monochromatic palette. Ornate silver floral bracelets, delicate rings, long earrings, a black choker with an icy-blue gemstone ornament and matching floral hair accessories create a frost-inspired finish. Soft center-parted styling and shimmering blue-gray eye makeup complete the look.",
    "img": "images/i1796902925997.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Silver Chrysanthemum",
+   "naiPrompt": "ivory satin wrap top, overlapping v-neck, silver-gray ankle-length pleated hakama, wide icy-blue satin obi, layered folded obi sash, 1.3::large silver chrysanthemum obi brooch::, sheer ivory floor-length kimono robe, silver botanical embroidery on shoulders and borders, translucent trailing fabric, oversized kimono sleeves, pointed sleeve drapes, white tabi, ivory wooden geta, pale blue sandal straps, black choker with silver floral gemstone ornament, ornate silver chrysanthemum bracelets, delicate silver rings, long crystal dangling earrings, silver floral hair ornaments, dangling hair jewelry, loose center-parted hairstyle, softly tousled face-framing strands, shimmering icy-blue eyeshadow, soft eyeliner"
   },
   {
    "id": "i1796902925998",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A contemporary Japanese-inspired gothic outfit built around a fitted sheer black high-neck top with dark ornamental lace and tailored charcoal flared trousers. Deep front slits reveal crimson fabric inserts along the lower legs. A cropped burgundy patent leather jacket features sharply structured shoulders, wide kimono-inspired sleeves and intricate black embroidery around the cuffs. A layered black leather belt with a golden demon-shaped buckle supports a red oni mask decorated with braided crimson ropes and tassels. Pointed black leather boots, angular fingerless gloves, ornate golden earrings and a black buckle choker complete the outfit. Swept-back styling and asymmetrical crimson eye makeup reinforce its theatrical character.",
    "img": "images/i1796902925998.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Crimson Oni",
+   "naiPrompt": "sheer black fitted high-neck top, black ornamental floral lace, charcoal tailored flared trousers, 1.3::long front trouser slits with crimson fabric inserts::, cropped burgundy patent leather kimono jacket, exaggerated angular shoulders, open-front jacket, wide bell sleeves, black ornamental embroidery around sleeve cuffs, pointed black leather ankle boots, black buckle choker, ornate gold dangling earrings, layered black leather waist belts, golden demon-shaped belt buckle, black leather fingerless gloves, angular pointed wrist armor, 1.4::red horned oni mask attached to hip, thick braided crimson ropes, hanging red tassels::, swept-back tousled hairstyle, loose side strands, asymmetrical crimson eyeshadow, red vertical eyeliner streak, dark lipstick"
   },
   {
    "id": "i1796902925999",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A striking ivory-and-crimson festival ensemble featuring a sleeveless draped ivory wrap top, glossy black short shorts and a wide crimson satin obi. Braided red cords, golden floral clasps, decorative bells and tassels embellish the waistband. Detached translucent ivory kimono sleeves feature vivid red-and-gold flame embroidery, while exceptionally long ivory and crimson ribbons trail from the waist. Ivory ankle-length tabi socks and black wooden geta with red straps complement the outfit. A white kitsune mask with crimson markings is positioned diagonally over the hair, accompanied by golden hairpins, dangling earrings, red gemstone rings and a black choker with a golden pendant. Loose styling and delicate red eye makeup complete the fox-inspired aesthetic.",
    "img": "images/i1796902925999.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Sacred Kitsune",
+   "naiPrompt": "ivory sleeveless satin wrap top, draped crossover neckline, black patent leather short shorts, wide crimson satin obi, layered red fabric waistband, braided crimson obi cord, gold floral waist clasps, decorative golden bells, red hanging tassels, 1.3::long trailing ivory and crimson waist ribbons::, detached sheer ivory kimono sleeves, oversized draped sleeves, red and gold flame embroidery on sleeve ends, ivory ankle-length tabi, black wooden geta, crimson sandal straps, black choker with golden pendant, gold dangling earrings, red gemstone rings, 1.4::white kitsune mask with crimson markings worn diagonally on head::, decorative golden hairpins, loose tousled hairstyle, soft face-framing strands, red eyeshadow, crimson eyeliner, subtle red lipstick"
   },
   {
    "id": "i1796902926000",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A distressed winter punk ensemble combining a fitted ivory cropped top with strategically torn fabric, black leather short shorts and a cropped gray shaggy fur vest. Long fitted sleeves extend over the hands and feature distressed openings. A wide weathered gray belt with a sculptural silver wolf-head buckle is accompanied by long torn fabric strips and a small utility pouch. Dark gray ribbed over-the-knee socks contrast with smooth silver-gray knee-high boots and sturdy block heels. A layered black leather choker, pointed silver pendant, stacked bracelets, rings and dangling earrings reinforce the rugged aesthetic. Messy layered styling and charcoal smoky eye makeup complete the outfit.",
    "img": "images/i1796902926000.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Silver Wolf",
+   "naiPrompt": "fitted distressed ivory crop top, black leather short shorts, cropped shaggy gray fur vest, open-front fur vest, long fitted ivory sleeves, distressed sleeve cutouts, extra-long cuffs covering hands, dark charcoal ribbed over-kneehigh socks, silver-gray leather knee boots, block heels, angular boot toes, layered black leather buckle choker, silver pointed pendant necklace, stacked gray bracelets, silver rings, dangling silver earrings, wide weathered gray leather belt, 1.3::sculptural silver wolf-head belt buckle::, distressed gray fabric strips hanging from belt, small gray utility belt pouch, messy tousled hairstyle, irregular face-framing bangs, charcoal smoky eyeshadow, smudged eyeliner"
   },
   {
    "id": "i1796902926001",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A retro glam-rock outfit featuring a distressed ivory bandage-style crop top beneath a glossy cropped brown leather jacket with an extravagant black shaggy fur collar. Low-rise black flared trousers are embellished with large rust-brown tiger-striped fabric panels and exposed distressed seams. An aged brown leather belt with an ornate engraved buckle complements the rich earthy palette. Dark brown leather shoes, black fingerless gloves with golden claw ornaments, a miniature tiger-print shoulder bag and amber-tinted sunglasses reinforce the animal-inspired styling. A black leather choker, ornate earrings and tousled side-swept hair complete the ensemble.",
    "img": "images/i1796902926001.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Tiger Vice",
+   "naiPrompt": "distressed ivory bandage-style crop top, overlapping torn fabric strips, low-rise black flared trousers, 1.4::large rust-brown and black tiger-striped patchwork trouser panels, exposed distressed panel seams::, cropped glossy brown leather jacket, oversized black shaggy fur collar, open-front jacket, wide lapels, long straight leather sleeves, dark brown leather shoes, black leather buckle choker, ornate gold earrings, brown leather belt, engraved antique gold belt buckle, black fingerless leather gloves, elongated golden claw finger ornaments, miniature tiger-print shoulder bag, narrow amber-tinted sunglasses, tousled side-swept hairstyle, textured bangs, subtle smoky eye makeup"
   },
   {
    "id": "i1796902926002",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A futuristic streetwear ensemble centered on a fitted ivory high-neck top with angular side cutouts and loose knee-length gray shorts. A metallic gunmetal cropped jacket features dramatically pointed lapels, glossy surfaces and long structured sleeves. Elongated ivory fabric panels extend from either side of the shorts, creating an aerodynamic silhouette. A wide gray belt with a geometric silver buckle and a metallic silver utility pouch emphasize the industrial aesthetic. Black ankle socks and silver-gray athletic sneakers with broad fastening straps complete the outfit. Blue-tinted narrow sunglasses, a black buckle choker and loosely swept-back styling complement the cool metallic palette.",
    "img": "images/i1796902926002.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Chrome Racer",
+   "naiPrompt": "fitted ivory high-neck top, angular side cutouts, loose gray knee-length bermuda shorts, elongated pointed ivory side panels on shorts, metallic gunmetal ultra-cropped jacket, 1.3::exaggerated pointed metallic lapels::, open-front jacket, glossy metallic fabric, long structured sleeves, fitted jacket cuffs, black ankle socks, silver-gray athletic sneakers, broad sneaker fastening straps, layered sculptural sneaker soles, black leather buckle choker, silver earrings, silver rings, wide gray belt with geometric silver buckle, metallic silver rectangular hip pouch, narrow blue-tinted wraparound sunglasses, loosely swept-back hairstyle, tousled crown, loose face-framing strands, cool blue-gray eyeshadow"
   },
   {
    "id": "i1796902926003",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A sophisticated dark ensemble featuring an olive-gray halter top with a subtle snakeskin pattern, angular hem and open sides. Flowing black wide-leg trousers incorporate contrasting snakeskin-patterned side panels. Long detached black sleeves extend over the wrists and are decorated with sculptural silver serpent bracelets. A large coiled silver snake forms the centerpiece of the black waistband. Pointed black textured boots with block heels maintain the elegant silhouette. Additional accessories include a narrow black choker with a silver serpent ornament, olive-tinted sunglasses, silver earrings and rings. Tousled center-parted styling and deep olive lipstick echo the reptilian color palette.",
    "img": "images/i1796902926003.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Serpent Noir",
+   "naiPrompt": "olive-gray snakeskin-patterned halter top, high halter neckline, angular pointed hem, open sides, black high-waisted wide-leg trousers, olive-gray snakeskin-patterned trouser side panels, black waistband, 1.4::large sculptural coiled silver snake belt ornament::, detached black off-shoulder sleeves, fitted ruched sleeves, elongated pointed cuffs, pointed black textured ankle boots, block heels, black choker with silver serpent ornament, 1.3::coiled silver snake bracelets wrapping around forearms and wrists::, silver serpent rings, dangling silver earrings, narrow olive-tinted sunglasses, loose center-parted hairstyle, tousled face-framing strands, olive smoky eyeshadow, dark olive lipstick"
   },
   {
    "id": "i1796902926004",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A luxurious monochromatic streetwear outfit featuring a fitted white ribbed crop tank and oversized white wide-leg jeans with a gradual charcoal-black ombré effect around the hems. A cropped gray-and-white snow leopard-print fur jacket introduces a soft, extravagant texture. A wide white studded belt with an ornate silver buckle defines the low-rise waist. White chunky sneakers, a miniature fluffy white shoulder bag and narrow icy-blue sunglasses complement the winter-inspired palette. Silver claw rings, stacked translucent blue bracelets, long earrings and a black choker with a circular silver ornament complete the accessories. Loose center-parted styling and subtle cool-toned makeup maintain the polished appearance.",
    "img": "images/i1796902926004.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Snow Leopard",
+   "naiPrompt": "white ribbed cropped tank top, scoop neckline, low-rise oversized white wide-leg jeans, 1.3::white-to-charcoal ombre trouser hems::, contrast stitching, extra-long baggy jeans, cropped gray and white shaggy fur jacket, 1.3::snow leopard print fur::, open-front jacket, long fluffy sleeves, chunky white sneakers, black choker with circular silver ornament, long silver earrings, stacked translucent icy-blue bracelets, silver rings, elongated silver claw rings, wide white studded leather belt, ornate engraved silver belt buckle, miniature fluffy white shoulder bag, thin silver bag chain, narrow icy-blue tinted sunglasses, loose center-parted hairstyle, soft tousled face-framing strands, subtle cool-toned eyeshadow"
   },
   {
    "id": "i1796902926005",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "An extravagant all-black evening ensemble composed of a glossy draped halter top with an exceptionally deep plunging neckline and sweeping wide-leg trousers. Angular side cutouts interrupt the waistline, while a structured black corset belt with elaborate silver filigree creates a sculptural centerpiece. An off-the-shoulder leather jacket features oversized pointed lapels and elongated flared sleeves. The exceptionally long trouser hems pool into a dramatic train. Pointed patent leather shoes, black gloves with silver claw ornaments and a structured black handbag decorated with an elaborate silver dragon sculpture complete the outfit. A narrow black buckle choker, silver earrings and dark gothic makeup emphasize its severe elegance.",
    "img": "images/i1796902926005.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Obsidian Monarch",
+   "naiPrompt": "glossy black draped halter top, 1.3::extremely deep plunging v-neck::, black floor-length extra-wide-leg trousers, flowing glossy fabric, angular hip cutouts, pooling trouser hems, trailing fabric, structured black leather corset belt, ornate silver filigree corset buckle, off-shoulder black leather jacket, oversized angular lapels, long flared leather sleeves, pointed black patent leather shoes, narrow black buckle choker, long silver earrings, black leather gloves, elongated sculptural silver claw finger ornaments, 1.4::structured black handbag with elaborate sculptural silver dragon ornament::, loose center-parted hairstyle, sleek face-framing strands, dark smoky eyeshadow, black lipstick"
   },
   {
    "id": "i1796902926006",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A high-gloss motorsport-inspired punk outfit combining a fitted sheer black high-neck top with black lace side panels and crimson patent leather short shorts. Contrasting black side inserts accent the shorts, while a cropped red patent leather biker jacket features angular shoulders, oversized black lapels with horizontal lacing and segmented black detailing along the outer sleeves. A black leather belt with a rectangular silver buckle, sheer black socks and glossy knee-high boots create a sharp contrast against the crimson fabric. Black leather gloves, a red rectangular shoulder bag, narrow dark-tinted sunglasses and an ornate black choker complete the accessories. Windswept styling and dark eye makeup maintain the rebellious aesthetic.",
    "img": "images/i1796902926006.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Redline",
+   "naiPrompt": "fitted sheer black high-neck top, black floral lace side panels, crimson patent leather short shorts, contrasting black shorts side panels, cropped crimson patent leather biker jacket, structured angular shoulders, 1.3::oversized black lapels with horizontal crisscross lacing::, metallic collar hardware, hanging zipper pulls, long fitted red leather sleeves, segmented black ribbed strips along outer sleeves, sheer black knee-high socks, opaque black sock bands, glossy black leather knee boots, block heels, black choker with silver ornament, black leather belt with rectangular silver buckle, black leather gloves, rectangular crimson leather shoulder bag, narrow dark-tinted sunglasses, windswept tousled hairstyle, side-swept bangs, dark smoky eyeshadow, muted dark lipstick"
   },
   {
    "id": "i1796902926007",
    "cat": "c1796902647041",
-   "desc": "",
+   "desc": "A futuristic racing-inspired streetwear ensemble featuring a black ribbed crop tank and oversized washed-black jeans with bold cobalt-blue and metallic silver curved racing panels. A cropped sleeveless cobalt-blue racing vest features structured shoulders, reflective silver edging and assorted motorsport patches. Layered black and blue belts are decorated with an oversized silver buckle and circular red mechanical ornaments resembling racing taillights. Black-and-silver athletic sneakers and black fingerless leather gloves reinforce the industrial aesthetic. A black buckle choker, oversized circular silver earrings and narrow blue wraparound sunglasses complete the accessories. Voluminous windswept styling and cool smoky eye makeup finish the energetic look.",
    "img": "images/i1796902926007.jpg",
-   "fav": false
+   "fav": false,
+   "name": "Turbo Riot",
+   "naiPrompt": "black ribbed cropped tank top, low-rise washed black oversized baggy jeans, 1.4::curved cobalt-blue and metallic silver racing panels on trouser thighs::, extra-long stacked trouser hems, cropped cobalt-blue sleeveless racing vest, structured extended shoulders, reflective silver shoulder panels, metallic silver edge trim, assorted motorsport patches, open-front vest, black and silver chunky athletic sneakers, sculptural sneaker soles, black leather buckle choker, oversized circular silver filigree earrings, black fingerless leather gloves, layered black leather and cobalt-blue racing belts, oversized rectangular silver belt buckle, 1.4::circular red mechanical taillight ornaments attached to hip belt::, narrow blue wraparound sunglasses, voluminous windswept hairstyle, outward-swept side strands, tousled bangs, cool smoky eyeshadow"
   }
  ],
  "looks": [],
