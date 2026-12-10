@@ -133,20 +133,33 @@
     "coverType": "upload",
     "showCoverText": true,
     "coverFit": "blur",
-    "titleSize": 111,
+    "titleSize": 138,
     "titleY": 84,
     "titleInk": "#ffffff",
     "titleAlign": "center",
     "coverShade": 85,
     "showTop": true,
     "showBottom": true,
-    "coverImage": "images/mag-c1796902647041-1796903855218.png"
+    "coverImage": "images/mag-c1796902647041-1796904140872.png"
    }
   },
   {
    "id": "c1796903582286",
    "name": "Selebrate",
-   "char": "ch1"
+   "char": "ch1",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 74,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 35,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1796903582286-1796904145394.png"
+   }
   }
  ],
  "items": [
