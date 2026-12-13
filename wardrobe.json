@@ -233,17 +233,57 @@
   {
    "id": "c1797173981126",
    "name": "Lord",
-   "char": "ch1797173967924"
+   "char": "ch1797173967924",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 102,
+    "titleY": 78,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 83,
+    "showTop": true,
+    "showBottom": true,
+    "title": "LORD OF THE BAY",
+    "coverImage": "images/mag-c1797173981126-1797175004499.png"
+   }
   },
   {
    "id": "c1797174248563",
    "name": "CAPTAIN'S QUARTERS",
-   "char": "ch1797173967924"
+   "char": "ch1797173967924",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 74,
+    "titleY": 84,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 70,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1797174248563-1797175009225.png"
+   }
   },
   {
    "id": "c1797174537807",
    "name": "SALT & GOLD",
-   "char": "ch1797173967924"
+   "char": "ch1797173967924",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 144,
+    "titleY": 71,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 69,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1797174537807-1797175013161.png"
+   }
   }
  ],
  "items": [
