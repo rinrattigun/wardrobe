@@ -203,17 +203,59 @@
   {
    "id": "c1797170414745",
    "name": "Present",
-   "char": "ch1797170223139"
+   "char": "ch1797170223139",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 109,
+    "titleY": 78,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 85,
+    "showTop": true,
+    "showBottom": true,
+    "title": "The Golden Dynasty",
+    "coverImage": "images/mag-c1797170414745-1797175284276.png"
+   }
   },
   {
    "id": "c1797170878080",
    "name": "Chill",
-   "char": "ch1797170223139"
+   "char": "ch1797170223139",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 80,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 65,
+    "showTop": true,
+    "showBottom": true,
+    "title": "Silk Reverie",
+    "coverImage": "images/mag-c1797170878080-1797175289438.png"
+   }
   },
   {
    "id": "c1797171154001",
    "name": "Happ",
-   "char": "ch1797170223139"
+   "char": "ch1797170223139",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 118,
+    "titleY": 78,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 64,
+    "showTop": true,
+    "showBottom": true,
+    "title": "The Scarlet Heir",
+    "coverImage": "images/mag-c1797171154001-1797175292526.png"
+   }
   },
   {
    "id": "c1797173300903",
