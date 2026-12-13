@@ -420,17 +420,56 @@
   {
    "id": "c1797175997930",
    "name": "PRETTY POISON",
-   "char": "ch1797175968496"
+   "char": "ch1797175968496",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "crop",
+    "titleSize": 112,
+    "titleY": 79,
+    "titleInk": "#edc0cd",
+    "titleAlign": "center",
+    "coverShade": 80,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1797175997930-1797177484376.png"
+   }
   },
   {
    "id": "c1797176873512",
    "name": "SOFT BITE",
-   "char": "ch1797175968496"
+   "char": "ch1797175968496",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "crop",
+    "titleSize": 82,
+    "titleY": 84,
+    "titleInk": "#f5f5f5",
+    "titleAlign": "center",
+    "coverShade": 78,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1797176873512-1797177488530.png"
+   }
   },
   {
    "id": "c1797177068730",
    "name": "EMO WITH LOVE",
-   "char": "ch1797175968496"
+   "char": "ch1797175968496",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "crop",
+    "titleSize": 114,
+    "titleY": 78,
+    "titleInk": "#ffa8e4",
+    "titleAlign": "center",
+    "coverShade": 51,
+    "showTop": true,
+    "showBottom": true,
+    "coverImage": "images/mag-c1797177068730-1797177492076.png"
+   }
   }
  ],
  "items": [
