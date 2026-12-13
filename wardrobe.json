@@ -188,17 +188,59 @@
   {
    "id": "c1797169206579",
    "name": "Parade",
-   "char": "ch1797169141896"
+   "char": "ch1797169141896",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 104,
+    "titleY": 79,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 77,
+    "showTop": true,
+    "showBottom": true,
+    "title": "Crimson Division",
+    "coverImage": "images/mag-c1797169206579-1797175464196.png"
+   }
   },
   {
    "id": "c1797169438322",
    "name": "Home",
-   "char": "ch1797169141896"
+   "char": "ch1797169141896",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 72,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 73,
+    "showTop": true,
+    "showBottom": true,
+    "title": "Silent Morning",
+    "coverImage": "images/mag-c1797169438322-1797175468754.png"
+   }
   },
   {
    "id": "c1797169889991",
    "name": "Walk",
-   "char": "ch1797169141896"
+   "char": "ch1797169141896",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 74,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 83,
+    "showTop": true,
+    "showBottom": true,
+    "title": "Red After Dark",
+    "coverImage": "images/mag-c1797169889991-1797175471856.png"
+   }
   },
   {
    "id": "c1797170414745",
