@@ -302,17 +302,59 @@
   {
    "id": "c1797173300903",
    "name": "Street",
-   "char": "ch1797173282157"
+   "char": "ch1797173282157",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 71,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 78,
+    "showTop": true,
+    "showBottom": true,
+    "title": "STREET ANIMAL",
+    "coverImage": "images/mag-c1797173300903-1797175635243.png"
+   }
   },
   {
    "id": "c1797173401038",
    "name": "SLEEPY",
-   "char": "ch1797173282157"
+   "char": "ch1797173282157",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 84,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 74,
+    "showTop": true,
+    "showBottom": true,
+    "title": "LAZY LYNX",
+    "coverImage": "images/mag-c1797173401038-1797175639779.png"
+   }
   },
   {
    "id": "c1797173600598",
    "name": "ParadE",
-   "char": "ch1797173282157"
+   "char": "ch1797173282157",
+   "magazine": {
+    "coverType": "upload",
+    "showCoverText": true,
+    "coverFit": "blur",
+    "titleSize": 82,
+    "titleY": 74,
+    "titleInk": "#ffffff",
+    "titleAlign": "center",
+    "coverShade": 61,
+    "showTop": true,
+    "showBottom": true,
+    "title": "FERAL STAR",
+    "coverImage": "images/mag-c1797173600598-1797175643105.png"
+   }
   },
   {
    "id": "c1797173981126",
